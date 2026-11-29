@@ -1,0 +1,5 @@
+requests
+python-nmap
+dnspython
+python-whois
+beautifulsoup4
